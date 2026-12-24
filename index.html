@@ -96,7 +96,13 @@ section{padding:110px 0 0}
 .grid.reels{grid-template-columns:repeat(5,1fr);gap:18px}
 .reels .card strong{font-size:16px}
 .reels .card .who{font-size:11px}
-@media(max-width:1020px){.grid.reels{gap:12px}}
+@media(max-width:1020px){.grid.reels{grid-template-columns:repeat(4,1fr);gap:12px}}
+/* 11 reels: 5 + 6 so no card sits alone */
+@media(min-width:1021px){
+  .grid.reels{grid-template-columns:repeat(30,1fr)}
+  .reels .card{grid-column:span 6}
+  .reels .card:first-child:nth-last-child(11) ~ .card:nth-child(n+6){grid-column:span 5}
+}
 .card{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;width:100%;padding:10px 10px 22px;text-align:left;border-radius:var(--r);background:linear-gradient(180deg,#191919,#121212);border:1px solid var(--line);cursor:pointer;transition:border-color .3s,transform .3s}
 .card:hover{border-color:var(--line2);transform:translateY(-3px)}
 .pic{position:relative;display:block;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#222}
@@ -345,6 +351,7 @@ footer{margin-top:120px;border-top:1px solid var(--line)}
 
   // Local reels go in videos/ (720p H.264), covers in thumbs/. Vertical reels always show first.
   const vids = [
+    {t:'Santa Skydives Over Dubai', d:'Christmas film for DesertWave Tours: Santa vanishes from Dubai Marina, skydives over Palm Jumeirah and rides his sleigh to a waiting family, ending on fireworks and a branded contact end card.', cat:'Travel', who:'DesertWave Tours', src:'videos/desertwave-santa-skydive.mp4', poster:'thumbs/desertwave-santa-skydive.jpg', dur:28, vertical:true},
     {t:'Santa Visits DesertWave', d:'Christmas greeting reel for DesertWave Tours in Dubai: Santa drops by the office, waves hello and closes on a branded contact end card.', cat:'Travel', who:'DesertWave Tours', src:'videos/desertwave-santa-christmas.mp4', poster:'thumbs/desertwave-santa-christmas.jpg', dur:27, vertical:true},
     {t:'Dubai to Manila Flight Offers', d:'Flight-offer reel for DesertWave Tours in Dubai: a presenter walks through the airport as animated fare cards, a travel calendar and captions pop in around the shot, closing on a contact end card.', cat:'Travel', who:'DesertWave Tours', src:'videos/desertwave-ber-month.mp4', poster:'thumbs/desertwave-ber-month.jpg', dur:32, vertical:true},
     {t:'UAE Visit Visa Promo', d:'Visa promo reel for DesertWave Tours: three presenters cover the visa options, requirements and how to apply, with bold titles behind the speaker, animated icons and a 3D logo end card.', cat:'Travel', who:'DesertWave Tours', src:'videos/desertwave-visa-promo.mp4', poster:'thumbs/desertwave-visa-promo.jpg', dur:33, vertical:true},
