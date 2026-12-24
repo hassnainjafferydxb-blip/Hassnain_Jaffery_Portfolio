@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hassnain Jaffery, Video Editor in Dubai</title>
+<meta name="description" content="Hassnain Jaffery is a video editor, content creator and graphic designer based in Dubai, with 10+ years of editing film, TV, brand and social content.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0b0b; --card:#141414; --card2:#1a1a1a; --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.22);
+  --tx:#fff; --mute:#9b9b9b; --dim:#6d6d6d;
+  --c1:#2fd6f5; --c2:#3b6cff; --grad:linear-gradient(90deg,var(--c1),var(--c2));
+  --wa:#25d366;
+  --disp:"Syne",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+  --r:20px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--c1);outline-offset:3px}
+.wrap{width:min(1320px,100% - 48px);margin-inline:auto}
+h1,h2,h3{font-family:var(--disp);margin:0;line-height:1.05;letter-spacing:-.01em}
+.mute{color:var(--mute)}
+.kicker{font:300 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto;z-index:50;padding:18px 0;transition:background .3s}
+nav.solid{background:rgba(11,11,11,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:baseline;gap:2px;font:800 22px/1 var(--disp);letter-spacing:.02em}
+.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+.logo span{font-weight:500}
+.navpill{display:flex;align-items:center;gap:4px;padding:6px 6px 6px 18px;border-radius:99px;background:rgba(30,30,30,.55);border:1px solid var(--line);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.navpill a.l{position:relative;padding:8px 12px;font-size:14px;font-weight:500;color:#d6d6d6}
+.navpill a.l:hover,.navpill a.l[aria-current="true"]{color:#fff}
+.navpill a.l[aria-current="true"]::after{content:"";position:absolute;left:12px;right:12px;bottom:3px;height:2px;border-radius:2px;background:var(--grad)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:44px;padding:0 22px;border-radius:99px;border:1px solid var(--line2);background:transparent;font:500 15px/1 var(--body);cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s}
+.btn:hover{border-color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.white{background:#fff;color:#0b0b0b;border-color:#fff;font-weight:600}
+.btn.white:hover{background:#e7e7e7}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:#04210f;font-weight:600}
+.btn.wa:hover{filter:brightness(1.07)}
+.navpill .btn{min-height:40px;margin-left:8px}
+
+/* hero */
+.hero{position:relative;min-height:max(640px,100svh);display:flex;align-items:flex-end;overflow:hidden;isolation:isolate}
+.hero .bgimg{position:absolute;inset:0 0 0 auto;width:min(62%,900px);height:100%;object-fit:cover;object-position:50% 0%;z-index:-2}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  linear-gradient(90deg,var(--bg) 34%,rgba(11,11,11,.75) 52%,rgba(11,11,11,0) 78%),
+  linear-gradient(0deg,var(--bg) 2%,rgba(11,11,11,.0) 42%),
+  linear-gradient(180deg,rgba(11,11,11,.6),rgba(11,11,11,0) 22%)}
+.hero .wrap{padding:140px 0 84px}
+.hero h1{font-size:clamp(52px,8.4vw,128px);font-weight:700;letter-spacing:-.025em;line-height:.95}
+.hero h1 span{display:block}
+.hero h1 .g{padding-bottom:.12em;margin-bottom:-.12em;background:linear-gradient(90deg,#fff 30%,#8f8f8f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .role{margin:22px 0 0;max-width:620px;font-size:clamp(17px,1.5vw,20px);color:#e2e2e2}
+.hero .lead{margin:12px 0 0;max-width:560px;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{display:inline-flex;align-items:center;gap:9px;padding:8px 14px;border-radius:99px;border:1px solid var(--line2);font-size:13px;font-weight:500;color:#e6e6e6;background:rgba(20,20,20,.5)}
+.flag{width:20px;height:12px;border-radius:2px}
+.live{width:8px;height:8px;border-radius:50%;background:var(--wa);box-shadow:0 0 0 4px rgba(37,211,102,.18)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.scroll{position:absolute;left:22px;top:50%;transform:translateY(-50%) rotate(90deg);transform-origin:left center;font:400 11px/1 var(--body);letter-spacing:.3em;color:#cfcfcf}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:10px}
+.stat{padding:26px 28px;border-radius:var(--r);background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line)}
+.stat b{display:block;font:700 46px/1 var(--disp)}
+.stat span{display:block;margin-top:10px;color:var(--mute);font-size:14px}
+.stat.note b{font-size:22px;line-height:1.2}
+
+/* sections */
+section{padding:110px 0 0}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 40px;margin-bottom:34px}
+.head h2{font-size:clamp(38px,5vw,70px);font-weight:700}
+.head p{margin:0;max-width:440px}
+.sub{display:flex;align-items:center;gap:14px;margin:48px 0 18px}
+.sub h3{font-size:22px;font-weight:600}
+.sub::after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.filters button{padding:9px 16px;border-radius:99px;border:1px solid var(--line2);background:transparent;font-size:13px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#d6d6d6;cursor:pointer;transition:.2s}
+.filters button:hover{border-color:#fff;color:#fff}
+.filters button[aria-pressed="true"]{background:#fff;border-color:#fff;color:#0b0b0b}
+
+/* project cards */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid.reels{grid-template-columns:repeat(5,1fr);gap:18px}
+.reels .card strong{font-size:16px}
+.reels .card .who{font-size:11px}
+@media(max-width:940px){.grid.reels{grid-template-columns:repeat(4,1fr)}}
+.card{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;width:100%;padding:10px 10px 22px;text-align:left;border-radius:var(--r);background:linear-gradient(180deg,#191919,#121212);border:1px solid var(--line);cursor:pointer;transition:border-color .3s,transform .3s}
+.card:hover{border-color:var(--line2);transform:translateY(-3px)}
+.pic{position:relative;display:block;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#222}
+.reels .pic{aspect-ratio:9/16}
+.pic img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover .pic img{transform:scale(1.04)}
+.tag{position:absolute;top:12px;left:12px;z-index:2;padding:6px 13px;border-radius:99px;border:1px solid rgba(255,255,255,.75);background:rgba(10,10,10,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font:300 11px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.dur{position:absolute;right:12px;bottom:12px;z-index:2;padding:4px 8px;border-radius:7px;background:rgba(0,0,0,.6);font-size:12px;font-weight:500}
+.band{position:absolute;left:0;right:0;top:50%;z-index:1;height:44px;margin-top:-22px;display:flex;align-items:center;overflow:hidden;background:rgba(15,15,15,.28);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .3s}
+.band span{flex:none;display:flex;gap:28px;padding-right:28px;white-space:nowrap;font:500 15px/1 var(--disp);letter-spacing:.04em;animation:marq 7s linear infinite}
+.card:hover .band,.card:focus-visible .band{opacity:1}
+@keyframes marq{to{transform:translateX(-100%)}}
+.card .who{display:block;margin:18px 12px 0}
+.card strong{display:block;margin:8px 12px 0;font:500 18px/1.3 var(--disp)}
+
+/* modal */
+dialog{width:min(1100px,100% - 32px);max-height:calc(100svh - 32px);padding:0;border:1px solid var(--line);border-radius:24px;background:#111;color:var(--tx);overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.78);backdrop-filter:blur(6px)}
+.mbody{display:grid;grid-template-columns:1.6fr 1fr;gap:0}
+.mbody.v{grid-template-columns:minmax(0,420px) 1fr}
+.stage{position:relative;background:#000;aspect-ratio:16/9}
+.mbody.v .stage{aspect-ratio:9/16;max-height:calc(100svh - 34px)}
+.stage video,.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+.stage img{object-fit:cover}
+.watch{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(0,0,0,.35);font-weight:600}
+.watch svg{width:74px;height:74px}
+.mtext{padding:34px 30px;display:flex;flex-direction:column;gap:14px}
+.mtext h3{font-size:30px;font-weight:700}
+.mtext p{margin:0}
+.mnav{display:flex;gap:10px;margin-top:auto;padding-top:10px}
+.x{position:absolute;top:14px;right:14px;z-index:3;width:42px;height:42px;border-radius:50%;border:1px solid var(--line2);background:rgba(17,17,17,.8);cursor:pointer;display:grid;place-items:center}
+.x svg{width:18px;height:18px}
+
+/* experience */
+.tl{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:200px 1fr 1.2fr;gap:30px;padding:30px 4px;border-bottom:1px solid var(--line);transition:background .3s}
+.row:hover{background:rgba(255,255,255,.02)}
+.row .y{font:600 18px/1.3 var(--disp);color:var(--mute)}
+.row.now .y{color:#fff;display:flex;align-items:center;gap:10px}
+.row.now .y::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c1);box-shadow:0 0 12px var(--c1)}
+.row h3{font-size:21px;font-weight:600;line-height:1.25}
+.row .pl{display:block;margin-top:8px}
+.row p{margin:0;color:var(--mute)}
+
+/* about */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.panel{padding:34px;border-radius:var(--r);background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line)}
+.panel h3{font-size:26px;font-weight:700;margin-bottom:22px}
+.genres{display:flex;flex-wrap:wrap;gap:10px}
+.genres span{padding:9px 15px;border-radius:99px;border:1px solid var(--line2);font-size:14px;color:#e2e2e2}
+.dolist{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.dolist li{display:flex;gap:16px;align-items:flex-start;padding:14px 0;border-bottom:1px solid var(--line)}
+.dolist li:last-child{border-bottom:0}
+.dolist i{flex:none;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:rgba(47,214,245,.08);border:1px solid rgba(47,214,245,.25);color:var(--c1)}
+.dolist svg{width:20px;height:20px}
+.dolist strong{display:block;font:600 17px/1.3 var(--disp)}
+.dolist span span{color:var(--mute);font-size:14px}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1.25fr 1fr;gap:22px}
+.form{display:grid;gap:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:grid;gap:8px;font-size:13px;font-weight:500;color:#cfcfcf}
+input,select,textarea{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--line2);background:#0f0f0f;font-size:15px;transition:border-color .2s}
+select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23aaa' stroke-width='1.6'%3E%3Cpath d='M1 1l5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
+select option{background:#111}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--c1)}
+textarea{resize:vertical;min-height:120px}
+[aria-invalid="true"]{border-color:#ff5d5d}
+.sendrow{display:flex;flex-wrap:wrap;gap:12px}
+.status{min-height:1.4em;margin:0;font-size:14px;color:var(--c1)}
+.list{display:flex;flex-direction:column;gap:6px}
+.li{display:flex;align-items:center;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;word-break:break-word}
+.li svg{width:20px;height:20px;flex:none;color:var(--c1)}
+.li a:hover{color:var(--c1)}
+.list .btn{margin-top:18px;align-self:flex-start}
+
+/* footer */
+footer{margin-top:120px;border-top:1px solid var(--line)}
+.big{display:block;padding:70px 0 40px;font:700 clamp(46px,11vw,170px)/.9 var(--disp);letter-spacing:-.03em;color:#2c2c2c;transition:color .4s}
+.big:hover{color:#fff}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:0 0 34px;color:var(--dim);font-size:14px}
+.foot a:hover{color:#fff}
+
+@media(max-width:1020px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .row{grid-template-columns:150px 1fr}
+  .row p{grid-column:2}
+  .contact,.duo,.mbody,.mbody.v{grid-template-columns:1fr}
+  .mbody.v .stage{max-height:70svh;aspect-ratio:9/16;width:min(100%,calc(70svh * .5625));margin-inline:auto}
+}
+@media(max-width:760px){
+  .navpill a.l{display:none}
+  .navpill{padding:5px}
+  .navpill .btn{margin:0}
+  .hero .bgimg{inset:0 0 auto 0;width:100%;height:62svh;object-position:50% 12%}
+  .hero::before{background:linear-gradient(0deg,var(--bg) 42%,rgba(11,11,11,.4) 58%,rgba(11,11,11,0) 72%),linear-gradient(180deg,rgba(11,11,11,.55),rgba(11,11,11,0) 18%)}
+  .hero .wrap{padding-top:50svh;padding-bottom:56px}
+  .scroll{display:none}
+  .stats{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .grid.reels{grid-template-columns:repeat(2,1fr);gap:12px}
+  .reels .card{padding:6px 6px 16px}
+  .reels .card strong{font-size:15px;margin-inline:6px}
+  .reels .card .who{margin-inline:6px}
+  .reels .tag{display:none}
+  .row{grid-template-columns:1fr;gap:10px}
+  .row p{grid-column:auto}
+  .two{grid-template-columns:1fr}
+  .panel{padding:24px}
+  section{padding-top:80px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{scroll-behavior:auto!important;transition:none!important}
+  .band span{animation:none}
+}
+</style>
+</head>
+<body>
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Hassnain Jaffery, home"><b>HJ</b><span>JAFFERY</span></a>
+  <div class="navpill">
+    <a class="l" href="#top">Home</a><a class="l" href="#work">Work</a><a class="l" href="#experience">Experience</a><a class="l" href="#about">About</a>
+    <a class="btn white" href="#contact">Let's Talk</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <img class="bgimg" src="hero.webp" alt="Hassnain Jaffery, video editor in Dubai" width="960" height="1200">
+  <span class="scroll" aria-hidden="true">SCROLL</span>
+  <div class="wrap">
+    <p class="kicker">Video editor · Content creator · Graphic designer</p>
+    <h1 style="margin-top:18px"><span>Hassnain</span><span class="g">Jaffery</span></h1>
+    <p class="role">Cutting stories for film, TV, brands and social media.</p>
+    <p class="lead">I bring motion graphics, video editing and social media content together, from feature films and kids' TV to tourism reels. I work closely with teams so every cut serves the brief.</p>
+    <div class="chips">
+      <span class="chip"><svg class="flag" viewBox="0 0 24 12" preserveAspectRatio="none" aria-label="UAE flag" role="img"><rect width="24" height="4" fill="#00732f"/><rect y="4" width="24" height="4" fill="#fff"/><rect y="8" width="24" height="4" fill="#000"/><rect width="6" height="12" fill="#ff0000"/></svg>Based in Dubai, UAE</span>
+      <span class="chip"><i class="live" aria-hidden="true"></i>Available for freelance</span>
+    </div>
+    <div class="cta">
+      <a class="btn white" href="#work">View my work <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="stats">
+    <div class="stat"><b>10+</b><span>Years of editing</span></div>
+    <div class="stat"><b>6</b><span>Studios and roles</span></div>
+    <div class="stat note"><b>Living and working in Dubai</b><span>Working with brands, studios and production teams across the UAE.</span></div>
+  </div>
+
+  <section id="work">
+    <div class="head"><h2>My Projects</h2><p class="mute">Films, promos and reels I edited myself. Pick one to watch it.</p></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter videos"></div>
+    <div id="reelsWrap"><div class="sub"><h3>Vertical reels</h3></div><div class="grid reels" id="reels"></div></div>
+    <div id="filmsWrap"><div class="sub"><h3>Films and campaigns</h3></div><div class="grid" id="films"></div></div>
+  </section>
+
+  <section id="experience">
+    <div class="head"><h2>Experience</h2><p class="mute">Film, TV and brand content, now based in Dubai.</p></div>
+    <div class="tl" id="tl"></div>
+  </section>
+
+  <section id="about">
+    <div class="head"><h2>About</h2><p class="mute">What I cut, and everything around the cut.</p></div>
+    <div class="duo">
+      <div class="panel"><h3>What I edit</h3><div class="genres" id="genres"></div></div>
+      <div class="panel">
+        <h3>What I do</h3>
+        <ul class="dolist">
+          <li><i><svg viewBox="0 0 24 24"><path d="M9 7l8 5-8 5z" fill="currentColor"/></svg></i><span><strong>Video editing</strong><span>Reels, films, promos and documentaries</span></span></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 16c4-8 8 4 16-8"/><circle cx="20" cy="8" r="1.6" fill="currentColor"/></svg></i><span><strong>Motion graphics</strong><span>Animated captions, titles and graphics</span></span></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="5" width="14" height="14" rx="3"/><path d="M5 14l4-3 4 3 3-2 3 2"/></svg></i><span><strong>Graphic design</strong><span>Standees, brochures and social posts</span></span></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M9 7l1.5-2h3L15 7"/></svg></i><span><strong>Photography</strong><span>Shoots and photo editing</span></span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="head"><h2>Let's Talk</h2><p class="mute">Tell me about your film, reel or campaign. Write your message once, then send it on WhatsApp or by email.</p></div>
+    <div class="contact">
+      <div class="panel">
+        <form class="form" id="cform" novalidate>
+          <div class="two">
+            <label for="cf-name">Your name<input id="cf-name" name="name" type="text" autocomplete="name" placeholder="Sara Ahmed" required></label>
+            <label for="cf-type">Project type<select id="cf-type" name="type"><option>Reel or social video</option><option>Real estate video</option><option>Brand or corporate film</option><option>Commercial</option><option>Documentary</option><option>Feature film or trailer</option><option>Something else</option></select></label>
+          </div>
+          <label for="cf-msg">Message<textarea id="cf-msg" name="message" rows="4" placeholder="What you need, length, deadline and budget range" required></textarea></label>
+          <div class="sendrow">
+            <a class="btn wa" id="cf-wa" href="https://wa.me/971561508035" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.6-.3z"/></svg>Send on WhatsApp</a>
+            <a class="btn white" id="cf-mail" href="mailto:hassnainjafferydxb@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Send by email</a>
+          </div>
+          <p class="status" id="msg" role="status"></p>
+        </form>
+      </div>
+      <div class="panel list">
+        <h3 style="margin-bottom:6px">Contact</h3>
+        <div class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><a href="mailto:hassnainjafferydxb@gmail.com">hassnainjafferydxb@gmail.com</a></div>
+        <div class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><a href="tel:+971561508035">+971 56 150 8035</a></div>
+        <div class="li"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.3 7-12a7 7 0 1 0-14 0c0 5.7 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Dubai, United Arab Emirates</span></div>
+        <button class="btn" id="copy" type="button">Copy email address</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="big" href="#contact">Let's cut something.</a>
+    <div class="foot"><span>© 2026 Hassnain Jaffery. Video editor, Dubai.</span><a href="#top">Back to top ↑</a></div>
+  </div>
+</footer>
+
+<dialog id="modal" aria-labelledby="mtitle">
+  <button class="x" id="mclose" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="mbody" id="mbody"></div>
+</dialog>
+
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const jobs = [
+    {y:'2026 – now', t:'Digital Creator, Rambelz & DesertWave Tourism', p:'Dubai, UAE', d:'Edit reels and promotional videos with captions and motion graphics, design standees and brochures, and handle video production, photography and photo editing for both brands.', now:true},
+    {y:'2022', t:'Feature Film Editor, Freelance', p:'Freelance', d:'Edit feature films for independent clients, shaping the story, pace and final cut.'},
+    {y:'2021', t:'Video Editor, Lucid Studios', p:'Studio', d:'Edited video content and worked on post-production.'},
+    {y:'2021', t:'Video Editor, Sparx Media', p:'Studio', d:'Edited video content and worked on post-production.'},
+    {y:'2011 – 2018', t:'Video Editor, Wikkid Plus (Kids Channel)', p:'Broadcast TV', d:"Edited programmes for a children's television channel, keeping content bright, fast and right for young viewers."},
+    {y:'2007', t:'Video Editor, Nida Studios', p:'Studio', d:'Edited feature films, documentaries, real estate videos, songs, dramas, sports and live shows.'}
+  ];
+  document.getElementById('tl').innerHTML = jobs.map(j => `<div class="row${j.now?' now':''}"><span class="y">${esc(j.y)}</span><div><h3>${esc(j.t)}</h3><span class="pl kicker">${esc(j.p)}</span></div><p>${esc(j.d)}</p></div>`).join('');
+
+  const genres = ['Feature film','Documentary','Real estate','Music videos','Drama','Sports','Live shows','Kids TV','Tourism reels','Social media'];
+  document.getElementById('genres').innerHTML = genres.map(g => `<span>${esc(g)}</span>`).join('');
+
+  // Local reels go in videos/ (720p H.264), covers in thumbs/. Vertical reels always show first.
+  const vids = [
+    {t:'Santa Visits DesertWave', d:'Christmas greeting reel for DesertWave Tours in Dubai: Santa drops by the office, waves hello and closes on a branded contact end card.', cat:'Travel', who:'DesertWave Tours', src:'videos/desertwave-santa-christmas.mp4', poster:'thumbs/desertwave-santa-christmas.jpg', dur:27, vertical:true},
+    {t:'Dubai to Manila Flight Offers', d:'Flight-offer reel for DesertWave Tours in Dubai: a presenter walks through the airport as animated fare cards, a travel calendar and captions pop in around the shot, closing on a contact end card.', cat:'Travel', who:'DesertWave Tours', src:'videos/desertwave-ber-month.mp4', poster:'thumbs/desertwave-ber-month.jpg', dur:32, vertical:true},
+    {t:'UAE Visit Visa Promo', d:'Visa promo reel for DesertWave Tours: three presenters cover the visa options, requirements and how to apply, with bold titles behind the speaker, animated icons and a 3D logo end card.', cat:'Travel', who:'DesertWave Tours', src:'videos/desertwave-visa-promo.mp4', poster:'thumbs/desertwave-visa-promo.jpg', dur:33, vertical:true},
+    {t:'Real estate reel: Binghatti Location', d:'Arabic property reel about a Binghatti project near Academic City and Zayed University, with a glowing 3D-style city map, word-by-word captions and a contact end card.', cat:'Real estate', who:'Amir M. Osman', src:'videos/amir-binghatti-holo.mp4', poster:'thumbs/amir-binghatti-holo.jpg', dur:24, vertical:true},
+    {t:'Real estate reel: Amir M. Osman', d:'Arabic real estate reel for a Dubai property consultant, with animated captions, price graphics and a contact end card.', cat:'Real estate', who:'Amir M. Osman', src:'videos/amir-real-estate-1.mp4', poster:'thumbs/amir-real-estate-1.jpg', dur:31, vertical:true},
+    {t:'Real estate reel: Dreams Into An Address', d:'Dubai property reel with a holographic city model, word-by-word captions and a night shoot at Dubai Marina.', cat:'Real estate', who:'Amir M. Osman', src:'videos/amir-real-estate-2.mp4', poster:'thumbs/amir-real-estate-2.jpg', dur:20, vertical:true},
+    {t:'Leaving for Work', d:'Lifestyle reel filmed at the Rosewood London, High Holborn, with script titles and a hotel end card.', cat:'Lifestyle', who:'Rosewood London', src:'videos/leaving-for-work.mp4', poster:'thumbs/leaving-for-work.jpg', dur:25, vertical:true},
+    {t:'Morning at the Rosewood', d:'Cinematic get-ready-with-me film at the Rosewood London, with the hotel as a character: curtain reveal, rooftop views and a script title.', cat:'Lifestyle', who:'Rosewood London', src:'videos/morning-at-the-rosewood.mp4', poster:'thumbs/morning-at-the-rosewood.jpg', dur:76, vertical:true},
+    {t:'Crystal Morning', d:'Slow morning reel at the Rosewood London: waking up, tea service and a relaxed lounge moment.', cat:'Lifestyle', who:'Rosewood London', src:'videos/crystal-morning.mp4', poster:'thumbs/crystal-morning.jpg', dur:30, vertical:true},
+    {t:'My Hair Routine', d:'Hair routine reel shot at the Rosewood London, built around a hook title and close product shots.', cat:'Lifestyle', who:'Rosewood London', src:'videos/my-hair-routine.mp4', poster:'thumbs/my-hair-routine.jpg', dur:30, vertical:true},
+    {t:'British Council: Schools Online', d:'Edited at Lucid Studios for the British Council.', cat:'Documentary', who:'British Council', src:'videos/british-council-schools-online.mp4', poster:'thumbs/vimeo-112045693.jpg', dur:154},
+    {t:'BC FAV: John Martin, Artistic Director', d:'Edited at Lucid Studios for the British Council.', cat:'Corporate', who:'British Council', src:'videos/bc-fav-john-martin.mp4', poster:'thumbs/vimeo-118254117.jpg', dur:125},
+    {t:"PSO: Pakistan's Energy Lifeline", d:'Corporate film for Pakistan State Oil, produced by Lucid Studios. Credited as editor.', cat:'Corporate', who:'Lucid Studios', src:'videos/pso-energy-lifeline.mp4', poster:'thumbs/vimeo-96833905.jpg', dur:134},
+    {t:'Igloo King Cone TVC', d:'TV commercial for Igloo Ice Cream, produced by Lucid Studios.', cat:'Commercials', who:'Igloo Ice Cream', src:'videos/igloo-king-cone.mp4', poster:'thumbs/vimeo-417791442.jpg', dur:32},
+    {t:'The Journey behind Wasim Akram 414', d:'Behind-the-scenes film on the making of the Wasim Akram 414 fragrance by J. Fragrances, for Global Athlete Management Experts (GAME).', cat:'Documentary', who:'GAME', src:'videos/wasim-akram-414.mp4', poster:'thumbs/yt-A4lBOgVqSv8.jpg', dur:278},
+    {t:'The World At Their Feet', d:'Documentary for the Karachi United Football Foundation, about helping young people in Karachi through football. Produced by Lucid Studios.', cat:'Documentary', who:'Lucid Studios', src:'videos/world-at-their-feet.mp4', poster:'thumbs/vimeo-562417336.jpg', dur:698},
+    {t:'Project Ghazi: Official Trailer', d:'Official trailer for the feature film Project Ghazi.', cat:'Feature film', who:'Project Ghazi', src:'videos/project-ghazi-trailer.mp4', poster:'thumbs/vimeo-666857708.jpg', dur:115},
+    {t:'Project Ghazi: Teaser', d:'Teaser for the feature film Project Ghazi, presented by Tang.', cat:'Feature film', who:'Project Ghazi', src:'videos/project-ghazi-teaser.mp4', poster:'thumbs/yt-ixCT3rmm0NA.jpg', dur:31},
+    {t:'Project Ghazi: 30s Trailer', d:'Short 30-second trailer cut for the feature film Project Ghazi, ending on the July 14 release card.', cat:'Feature film', who:'Project Ghazi', src:'videos/project-ghazi-trailer-30s.mp4', poster:'thumbs/project-ghazi-trailer-30s.jpg', dur:30},
+    {t:'Tang presents Project Ghazi', d:'Tang tie-in commercial for the feature film Project Ghazi, mixing film footage with the brand story.', cat:'Commercials', who:'Tang', src:'videos/tang-project-ghazi.mp4', poster:'thumbs/tang-project-ghazi.jpg', dur:30}
+  ];
+  vids.sort((a,b) => (b.vertical?1:0) - (a.vertical?1:0));
+
+  const fmt = sec => `${Math.floor(sec/60)}:${String(Math.floor(sec%60)).padStart(2,'0')}`;
+  const verb = v => v.src ? 'Watch reel' : `Watch on ${v.yt?'YouTube':'Vimeo'}`;
+  const arrow = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+  const card = (v,i) => {
+    const m = `<span>${(verb(v).toUpperCase()+' '+arrow+' ').repeat(3)}</span>`;
+    return `<button class="card" type="button" data-i="${i}"><span class="pic"><span class="tag">${esc(v.cat)}</span><img src="${esc(v.poster)}" alt="" loading="lazy"><span class="band" aria-hidden="true">${m}${m}</span>${v.dur?`<span class="dur">${fmt(v.dur)}</span>`:''}</span><span class="who kicker">${esc(v.who)}</span><strong>${esc(v.t)}</strong></button>`;
+  };
+  let filt = 'All';
+  const reels = document.getElementById('reels'), films = document.getElementById('films');
+  const render = () => {
+    const list = vids.map((v,i) => ({v,i})).filter(x => filt === 'All' || x.v.cat === filt);
+    const r = list.filter(x => x.v.vertical), f = list.filter(x => !x.v.vertical);
+    reels.innerHTML = r.map(x => card(x.v,x.i)).join(''); films.innerHTML = f.map(x => card(x.v,x.i)).join('');
+    document.getElementById('reelsWrap').hidden = !r.length; document.getElementById('filmsWrap').hidden = !f.length;
+  };
+  const filters = document.getElementById('filters');
+  const cats = ['All', ...new Set(vids.map(v => v.cat))];
+  filters.innerHTML = cats.map(c => `<button type="button" aria-pressed="${c==='All'}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+  filters.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; filt = b.dataset.c; filters.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); render(); });
+  render();
+
+  // Player modal
+  const modal = document.getElementById('modal'), mbody = document.getElementById('mbody');
+  let cur = 0;
+  const open = i => {
+    cur = i; const v = vids[i];
+    const link = v.yt ? `https://www.youtube.com/watch?v=${esc(v.yt)}` : v.vimeo ? `https://vimeo.com/${esc(v.vimeo)}` : '';
+    const stage = v.src
+      ? `<video src="${esc(v.src)}" poster="${esc(v.poster)}" controls playsinline autoplay preload="metadata"></video>`
+      : `<img src="${esc(v.poster)}" alt=""><a class="watch" href="${link}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="rgba(0,0,0,.45)" stroke="#fff" stroke-width="1"/><path d="M10 8l6 4-6 4z" fill="#fff"/></svg><span>${verb(v)}${v.dur?` · ${fmt(v.dur)}`:''}</span></a>`;
+    mbody.className = 'mbody' + (v.vertical ? ' v' : '');
+    mbody.innerHTML = `<div class="stage">${stage}</div><div class="mtext"><span class="kicker">${esc(v.who)} · ${esc(v.cat)}</span><h3 id="mtitle">${esc(v.t)}</h3><p class="mute">${esc(v.d)}</p>${link?`<a class="btn white" style="align-self:flex-start" href="${link}" target="_blank" rel="noopener">${verb(v)} ${arrow}</a>`:''}<div class="mnav"><button class="btn" type="button" data-step="-1">← Previous</button><button class="btn" type="button" data-step="1">Next →</button></div></div>`;
+    if (!modal.open) modal.showModal();
+  };
+  const grids = e => { const b = e.target.closest('[data-i]'); if (b) open(+b.dataset.i); };
+  reels.addEventListener('click', grids); films.addEventListener('click', grids);
+  mbody.addEventListener('click', e => { const s = e.target.closest('[data-step]'); if (s) open((cur + +s.dataset.step + vids.length) % vids.length); });
+  document.getElementById('mclose').addEventListener('click', () => modal.close());
+  modal.addEventListener('click', e => { if (e.target === modal) modal.close(); });
+  modal.addEventListener('close', () => { if (!modal.open) mbody.innerHTML = ''; });
+
+  // Nav: solid on scroll + active link
+  const nav = document.getElementById('nav'), links = [...document.querySelectorAll('.navpill a.l')];
+  const onScroll = () => {
+    nav.classList.toggle('solid', scrollY > 40);
+    let id = 'top';
+    ['work','experience','about','contact'].forEach(s => { const el = document.getElementById(s); if (el && el.getBoundingClientRect().top < innerHeight * .4) id = s; });
+    links.forEach(a => a.setAttribute('aria-current', String(a.getAttribute('href') === '#'+id)));
+  };
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+
+  // Contact form: WhatsApp + email
+  const fName = document.getElementById('cf-name'), fType = document.getElementById('cf-type'), fMsg = document.getElementById('cf-msg');
+  const wa = document.getElementById('cf-wa'), mail = document.getElementById('cf-mail'), msg = document.getElementById('msg');
+  const compose = () => `Hi Hassnain, I'm ${fName.value.trim() || 'a new client'}.
+Project: ${fType.value}
+
+${fMsg.value.trim()}`;
+  const syncLinks = () => {
+    const body = compose();
+    wa.href = 'https://wa.me/971561508035?text=' + encodeURIComponent(body);
+    mail.href = 'mailto:hassnainjafferydxb@gmail.com?subject=' + encodeURIComponent('New project: ' + fType.value) + '&body=' + encodeURIComponent(body);
+  };
+  [fName, fType, fMsg].forEach(el => el.addEventListener('input', syncLinks));
+  const guard = e => {
+    const bad = [fName, fMsg].filter(el => !el.value.trim());
+    [fName, fMsg].forEach(el => el.setAttribute('aria-invalid', String(bad.includes(el))));
+    if (bad.length) { e.preventDefault(); bad[0].focus(); msg.textContent = 'Please add your name and a short message first.'; return; }
+    syncLinks();
+    msg.textContent = e.currentTarget === wa ? 'Opening WhatsApp with your message. Press send there to deliver it.' : 'Opening your email app with your message. If nothing opens, write to hassnainjafferydxb@gmail.com.';
+  };
+  wa.addEventListener('click', guard); mail.addEventListener('click', guard);
+  document.getElementById('cform').addEventListener('submit', e => e.preventDefault());
+  syncLinks();
+  document.getElementById('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('hassnainjafferydxb@gmail.com'); msg.textContent = 'Email copied to clipboard.'; }
+    catch (e) { msg.textContent = 'Copy blocked here. Email: hassnainjafferydxb@gmail.com'; }
+  });
+}
+</script>
+</body>
+</html>
